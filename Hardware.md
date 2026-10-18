@@ -1,0 +1,26 @@
+# Hardware
+
+**[Deutsch](#deutsch) · [English](#english)**
+
+---
+
+## Deutsch
+
+Das Next läuft auf dem **ESP32 CYD** („Cheap Yellow Display“) **ESP32-2432S028**:
+
+| Teil | Daten |
+|---|---|
+| Prozessor | ESP32 (Dual-Core, 4 MB Flash, kein PSRAM) |
+| Display | 2,8" 320×240, Controller **ST7789** (SPI) |
+| Touch | resistiv (XPT2046); das Next nutzt nur das Antippen zum Blättern |
+| Anschluss | USB (Strom und Flashen) |
+
+Die Pins sind die des CYD-Standards (Display: MOSI 13, MISO 12, SCLK 14, CS 15, DC 2, Hintergrundlicht 21; Touch-Interrupt 36).
+
+**Display-Varianten:** Auf den üblichen CYD sitzt ein ST7789 (Vorgabe: RGB, Farben nicht invertiert). Sieht das Bild bei dir falsch aus, kannst du in der Weboberfläche den Controller, „Drehen“ und „Farben invertieren“ ändern (Neustart nötig).
+
+---
+
+## English
+
+Next runs on the **ESP32 CYD** ("Cheap Yellow Display") **ESP32-2432S028**: ESP32 (dual core, 4 MB flash, no PSRAM), 2.8" 320×240 display with an **ST7789** controller (SPI), resistive touch (only used to turn pages), USB for power and flashing. Standard CYD pins. If the picture looks wrong, change the controller, "Drehen" (rotate) and "Farben invertieren" (invert colours) in the web interface (restart needed).
