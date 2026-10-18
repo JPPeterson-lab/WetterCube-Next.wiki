@@ -14,7 +14,7 @@ Alles stellst du in der Weboberfläche ein: `http://wettercube-next.local` (oder
 | **Räume** | Bis zu vier Sensorwerte der Fusion für die Kachel „Räume“. Ohne Auswahl erscheinen die ersten vier. Die Liste entsteht aus den Werten, die die Fusion liefert |
 | **Fusion** | Adresse der Fusion; leer = automatisch suchen |
 | **Display** | Controller (ST7789 ist die Vorgabe), 180° drehen, Farben invertieren; wirkt nach einem Neustart |
-| **Update** | Version, Suche nach Updates, Installation, Firmware-Datei |
+| **Update** | Version, Suche nach Updates (auf Knopfdruck; automatische Suche alle 6 Stunden optional, Vorgabe aus), Installation, Firmware-Datei |
 | **Weiteres** | Protokoll (`/log`), WLAN ändern |
 
 **Biowetter:** Es zeigt die vier Kategorien aus den Einstellungen der Fusion (Kurzübersicht), für Vormittag oder Nachmittag.
