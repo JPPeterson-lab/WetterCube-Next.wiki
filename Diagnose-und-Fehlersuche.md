@@ -16,6 +16,7 @@ Das **Protokoll** steht unter `http://wettercube-next.local/log` (neueste Zeile 
 | „Suche die Fusion...“ bleibt stehen | Fusion läuft nicht oder ist älter als v0.9.9-alpha6; Adresse der Fusion in der Weboberfläche eintragen |
 | „keine aktuellen Daten“ | Fusion nicht erreichbar; WLAN und Adresse prüfen |
 | Kachel „Räume“ zeigt „keine Sensoren“ | die Fusion liefert keine sichtbaren Sensoren; dort Sensoren einrichten |
+| Display ist nachts dunkel | Nachtmodus: „Display aus“ ist eingestellt. Antippen schaltet es für einige Sekunden an; ändern unter „Nachtmodus“ in der Weboberfläche |
 | Weboberfläche nicht erreichbar | `http://` und die IP-Adresse aus dem Router nutzen statt `wettercube-next.local` |
 | WLAN geändert oder Router getauscht | Das Gerät öffnet nach kurzer Zeit das Einrichtungsnetz „WetterCube-Next-Setup“ |
 
