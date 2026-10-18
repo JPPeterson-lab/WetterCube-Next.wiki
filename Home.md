@@ -8,7 +8,7 @@
 
 **WetterCube Next** ist ein zusätzliches Modul zur [WetterCube Fusion](https://github.com/JPPeterson-lab/WetterCube-Fusion): ein kleiner **ESP32 CYD** (2,8", 320×240) zeigt Daten der Fusion, zum Beispiel im Büro Temperatur und Biowetter, im Schlafzimmer Allergene und Vorhersage. Kein MQTT-Broker nötig.
 
-> **Status:** Alpha (Version 0.1.0-alpha2). Voraussetzung: eine WetterCube Fusion ab v0.9.9-alpha6 im selben Netz.
+> **Status:** Alpha (Version 0.1.0-alpha3). Voraussetzung: eine WetterCube Fusion ab v0.9.9-alpha6 im selben Netz.
 
 | Seite | Inhalt |
 |---|---|
@@ -27,6 +27,6 @@
 
 **WetterCube Next** is an additional module for the [WetterCube Fusion](https://github.com/JPPeterson-lab/WetterCube-Fusion): a small **ESP32 CYD** (2.8", 320×240) shows data from the Fusion, for example temperature and bio-weather in the office, allergens and forecast in the bedroom. No MQTT broker needed.
 
-> **Status:** alpha (version 0.1.0-alpha2). Requires a WetterCube Fusion from v0.9.9-alpha6 on the same network.
+> **Status:** alpha (version 0.1.0-alpha3). Requires a WetterCube Fusion from v0.9.9-alpha6 on the same network.
 
 Pages: [Roadmap](Roadmap), [Hardware](Hardware), [Inbetriebnahme](Inbetriebnahme) (setup), [Einstellungen](Einstellungen) (settings), [Anbindung an die Fusion](Anbindung-an-die-Fusion) (connection to the Fusion), [Updates](Updates), [Diagnose und Fehlersuche](Diagnose-und-Fehlersuche) (troubleshooting), [Entwicklung](Entwicklung) (development).
