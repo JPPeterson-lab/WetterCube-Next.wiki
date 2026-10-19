@@ -8,7 +8,7 @@
 
 **Hinweis:** WetterCube ist ein Softwareprojekt. Das Board kaufst du selbst, ein Gehäuse gestaltest oder druckst du nach deinem Geschmack; ich versuche, passende Gehäuse anzubieten.
 
-Das Next läuft auf dem **ESP32 CYD** („Cheap Yellow Display“) **ESP32-2432S028**:
+Das Next braucht **keine Verkabelung** und kein Löten: Ein komplettes Board mit integriertem Display macht den Bau auch für Leute einfach, die sich mit dem Verkabeln von ESP32 und Co. nicht auskennen. Es läuft auf dem **ESP32 CYD** („Cheap Yellow Display“) **ESP32-2432S028**:
 
 | Teil | Daten |
 |---|---|
@@ -27,4 +27,4 @@ Die Pins sind die des CYD-Standards (Display: MOSI 13, MISO 12, SCLK 14, CS 15, 
 
 **Note:** WetterCube is a software project. You buy the board yourself and design or print a case to your own taste; I try to offer matching cases.
 
-Next runs on the **ESP32 CYD** ("Cheap Yellow Display") **ESP32-2432S028**: ESP32 (dual core, 4 MB flash, no PSRAM), 2.8" 320×240 display with an **ST7789** controller (SPI), resistive touch (only used to turn pages), USB for power and flashing. Standard CYD pins. If the picture looks wrong, change the controller, "Drehen" (rotate) and "Farben invertieren" (invert colours) in the web interface (restart needed).
+Next needs **no wiring** and no soldering: a complete board with an integrated display makes building easy even for people who know nothing about wiring up an ESP32 and the like. It runs on the **ESP32 CYD** ("Cheap Yellow Display") **ESP32-2432S028**: ESP32 (dual core, 4 MB flash, no PSRAM), 2.8" 320×240 display with an **ST7789** controller (SPI), resistive touch (only used to turn pages), USB for power and flashing. Standard CYD pins. If the picture looks wrong, change the controller, "Drehen" (rotate) and "Farben invertieren" (invert colours) in the web interface (restart needed).
